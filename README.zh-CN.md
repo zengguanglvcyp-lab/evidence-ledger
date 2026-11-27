@@ -59,6 +59,20 @@ English documentation: [README.md](README.md)
 6. **可移植**：台账、登记表、报告全部纯文本（CSV/YAML/MD），可进 git、可 diff、可重放。
 7. **零领域硬编码**：领域词汇全部进用户自定义 profile（证据阶梯、限定维度、禁令、强度动词）；规则引擎不含任何领域分支；profile 只能调严重度，不能关规则。
 
+## 安装
+
+**作为 agent 技能（推荐）**：从 [Releases](https://github.com/zengguanglvcyp-lab/evidence-ledger/releases) 下载 `evidence-ledger-<版本>.zip`，解压到你的技能目录（如 `~/.codearts/skills/`、`~/.claude/skills/`）。
+
+**作为 npm 包（GitHub Packages）**：一次性配置作用域 registry：
+
+```bash
+npm config set @zengguanglvcyp-lab:registry https://npm.pkg.github.com
+npm config set //npm.pkg.github.com/:_authToken <你的_GITHUB_TOKEN>
+npx @zengguanglvcyp-lab/evidence-ledger --help
+```
+
+**从源码运行**：克隆仓库后直接 `python scripts/el.py`，仅需 Python ≥ 3.10。
+
 ## 工作方式
 
 ```

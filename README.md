@@ -60,6 +60,20 @@ Five failure modes recur across empirical fields — transportation, machine lea
 6. **Portable.** Ledger, registry, reports: plain text (CSV/YAML/MD), git-friendly, replayable.
 7. **No domain hard-coding.** Domain vocabularies live in user-supplied profiles; the rule engine has zero domain branches, and profiles may adjust severity — never disable rules.
 
+## Installation
+
+**As an agent skill (recommended).** Download `evidence-ledger-<version>.zip` from [Releases](https://github.com/zengguanglvcyp-lab/evidence-ledger/releases) and unzip it into your agent's skills directory (e.g. `~/.codearts/skills/`, `~/.claude/skills/`).
+
+**As an npm package (GitHub Packages).** Configure the scoped registry once:
+
+```bash
+npm config set @zengguanglvcyp-lab:registry https://npm.pkg.github.com
+npm config set //npm.pkg.github.com/:_authToken <YOUR_GITHUB_TOKEN>
+npx @zengguanglvcyp-lab/evidence-ledger --help
+```
+
+**From source.** Clone the repo; scripts run with `python scripts/el.py` and require only Python ≥ 3.10.
+
 ## How it works
 
 ```
