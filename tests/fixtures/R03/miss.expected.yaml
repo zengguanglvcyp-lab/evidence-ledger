@@ -1,0 +1,4 @@
+rule: R03
+claim_span: "甲县处理率为 82%"
+verdict: pass
+exemption: "主表统一口径并写明定义与基准年；异基准年数据分表标注对照用途"

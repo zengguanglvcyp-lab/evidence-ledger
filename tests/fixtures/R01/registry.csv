@@ -1,0 +1,2 @@
+number_id,metric_name,value,unit,definition,denominator,base_year,as_of,level,source_kind,source_file,source_locator,sha256,frozen_version,owner,status,notes,updated_at
+N-0001,人均年收入,2.84,万元,家庭总收入/常住人口,NA,NA,2024-06,scenario,scenario,miss.md,L3,NA,v1,analyst,active,情景设定值,2026-01-01

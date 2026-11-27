@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# evidence-ledger runtime
+.evidence-ledger/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Local private profiles (never publish)
+private/

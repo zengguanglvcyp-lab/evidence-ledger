@@ -1,0 +1,4 @@
+rule: R02
+claim_span: "池内参考最优"
+verdict: near_miss
+exemption: "同段已给出候选池、约束与情景三重限定，锚点可解析"

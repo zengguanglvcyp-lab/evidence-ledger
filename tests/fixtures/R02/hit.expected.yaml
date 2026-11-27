@@ -1,0 +1,4 @@
+rule: R02
+claim_span: "全局最优方案"
+verdict: hit
+severity: P1

@@ -1,0 +1,6 @@
+rule: R04
+claim_span: "覆盖 312 与 287 个需求点且优于原方案"
+verdict: hit
+severity: P0
+reconcile_expect:
+  conflicts: 1

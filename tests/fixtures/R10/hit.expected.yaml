@@ -1,0 +1,4 @@
+rule: R10
+claim_span: "验证了方法在实际场景中的有效性"
+verdict: hit
+severity: P0

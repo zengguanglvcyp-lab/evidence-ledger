@@ -1,0 +1,4 @@
+rule: R08
+claim_span: "plot([118.3, 121.8, 126.4])"
+verdict: hit
+severity: P1

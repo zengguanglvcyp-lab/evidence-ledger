@@ -1,0 +1,4 @@
+rule: R04
+claim_span: "v1 为 312，v2 为 287"
+verdict: near_miss
+exemption: "显式并列对比且逐数字标注版本，属合规对比"

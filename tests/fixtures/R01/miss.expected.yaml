@@ -1,0 +1,4 @@
+rule: R01
+claim_span: "模型隐含人均年收入为 2.84 万元"
+verdict: near_miss
+exemption: "措辞已标注情景设定与模型隐含，与登记表等级 E0 一致，不构成越级"

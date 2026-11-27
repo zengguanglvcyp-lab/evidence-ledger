@@ -1,0 +1,72 @@
+id: ml
+version: 0.1
+extends: generic
+language: [zh, en]
+description: "机器学习实证结果档案：四级证据阶梯 + 禁止离线外推线上、测试集调参、单种子当稳定性。作为跨领域可移植性验证档案。"
+
+evidence_levels:
+  - id: E0
+    name: 研究自设/合成
+    definition: "研究者设定、合成数据或基准配置的取值"
+    examples: ["合成数据结果", "玩具设置", "假设性配置"]
+  - id: E1
+    name: 离线基准
+    definition: "固定基准/离线数据集上的评测结果"
+    examples: ["离线留出集指标", "公开基准集分数"]
+  - id: E2
+    name: 离线留出/回测
+    definition: "留出数据、回测或跨数据集泛化结果"
+    examples: ["跨域回测", "时间切分回测"]
+  - id: E3
+    name: 在线实验
+    definition: "真实用户/生产环境的对照实验（A/B、灰度）结果"
+    examples: ["在线 A/B 实验", "灰度放量指标"]
+  - id: E4
+    name: 生产验证/独立复现
+    definition: "全量生产验证或独立团队复现支持"
+    examples: ["全量生产指标", "第三方复现"]
+
+evidence_subtypes:
+  - id: SINGLE_SEED
+    name: 单种子结果
+    level: E1
+  - id: MULTI_SEED
+    name: 多种子平均
+    level: E2
+
+claim_types:
+  [numeric, comparative, causal, mechanism, generalization, feasibility, descriptive]
+
+scope_dimensions:
+  - id: dataset
+    name: 数据集/基准
+    required_for: [comparative, generalization, numeric]
+  - id: model_variant
+    name: 模型/配置
+    required_for: [comparative, feasibility]
+  - id: eval_setting
+    name: 评测设置（离线/在线、种子数、切分方式）
+    required_for: [comparative, generalization, feasibility]
+
+forbidden_inferences:
+  - from: "离线指标"
+    to: "线上效果/用户价值"
+    reason: "离线与在线分布不一致，离线提升不蕴含线上提升"
+  - from: "测试集表现"
+    to: "泛化能力/真实场景表现"
+    reason: "测试集参与调参或选择时不可作为泛化证据"
+  - from: "单种子结果"
+    to: "方法稳定性/显著性结论"
+    reason: "单次运行的波动不可解释为稳定差异"
+
+strength_verbs:
+  E4: [生产验证, 独立复现]
+  E3: [在线实验验证, A/B 验证, 实测]
+  E2: [回测, 留出验证, 估算]
+  E1: [基准评测, 推断]
+  E0: [合成设定, 假设, 设定为]
+
+table_rules:
+  single_base_year_per_table: false
+
+rule_overrides: {}

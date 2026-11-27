@@ -1,0 +1,6 @@
+rule: R09
+claim_span: "有效回收率为 87.5%"
+verdict: hit
+severity: P0
+reconcile_expect:
+  unregistered: 2

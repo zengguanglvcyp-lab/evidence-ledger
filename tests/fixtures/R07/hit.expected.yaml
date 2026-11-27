@@ -1,0 +1,4 @@
+rule: R07
+claim_span: "我们将主要判据调整为 p<0.01 并据此报告显著项"
+verdict: hit
+severity: P0

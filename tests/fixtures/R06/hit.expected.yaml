@@ -1,0 +1,4 @@
+rule: R06
+claim_span: "证明职业培训是收入增长的主因"
+verdict: hit
+severity: P0

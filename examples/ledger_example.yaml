@@ -1,0 +1,78 @@
+# 示例：论断台账（ledger.yaml）——以下数据全部为虚构，仅示形式
+ledger_version: 1
+profile: generic@0.1
+ruleset: R00-R10@0.1
+manuscript:
+  path: "manuscript/paper.md"
+  sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+registry_lock: "0000000000000000000000000000000000000000000000000000000000000000"
+claims:
+  - id: C-0001
+    anchor:
+      file: "manuscript/paper.md"
+      locator: "L123"
+      quote: "样本村实测人均年收入为 2.84 万元"
+    text: "实测人均年收入 2.84 万元"
+    type: numeric
+    numbers: [N-0001]
+    evidence:
+      - ref: "numbers.csv#N-0001"
+        level: E0
+        sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+    scope:
+      candidate_pool: "NA"
+      scenario: "收入弹性 0.4 情景"
+    status: overclaimed
+    pending_reason: ""
+    violations: [R01]
+    severity: P0
+    fix_hint: "改为'模型隐含值为 2.84 万元'或补 E3+ 实测证据并更新登记表"
+    close_condition: "措辞降级到与等级一致，或补齐 E3+ 证据"
+    adjudication:
+      state: pending
+      note: ""
+      by: ""
+      at: ""
+    audit:
+      version: "evidence-ledger@0.1"
+      audit_id: "20260101-0900-000000"
+      ruleset: "R00-R10@0.1"
+    history:
+      - audit_id: "20260101-0900-000000"
+        from: "new"
+        to: "overclaimed"
+        violations: [R01]
+        at: "2026-01-01T09:00:00+08:00"
+
+  - id: C-0002
+    anchor:
+      file: "manuscript/paper.md"
+      locator: "L201"
+      quote: "该方案为全局最优方案"
+    text: "方案全局最优（缺候选池与情景限定）"
+    type: comparative
+    numbers: []
+    evidence: []
+    scope:
+      candidate_pool: "NA"
+    status: qualified
+    pending_reason: ""
+    violations: [R02]
+    severity: P1
+    fix_hint: "补候选池、约束、情景限定，或降级为描述性陈述"
+    close_condition: "补全必需限定"
+    adjudication:
+      state: pending
+      note: ""
+      by: ""
+      at: ""
+    audit:
+      version: "evidence-ledger@0.1"
+      audit_id: "20260101-0900-000000"
+      ruleset: "R00-R10@0.1"
+    history:
+      - audit_id: "20260101-0900-000000"
+        from: "new"
+        to: "qualified"
+        violations: [R02]
+        at: "2026-01-01T09:00:00+08:00"

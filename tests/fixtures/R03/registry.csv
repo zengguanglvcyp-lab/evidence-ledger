@@ -1,0 +1,3 @@
+number_id,metric_name,value,unit,definition,denominator,base_year,as_of,level,source_kind,source_file,source_locator,sha256,frozen_version,owner,status,notes,updated_at
+N-0001,处理率,82,%,处理量/产生量,NA,2024,2024-12,official_stat,official_stat,hit.md,L3,NA,v1,analyst,active,,2026-01-01
+N-0002,处理率,76,%,新增管网达标量/排水量,NA,2023,2023-12,official_stat,official_stat,hit.md,L3,NA,v1,analyst,active,,2026-01-01

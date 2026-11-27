@@ -1,0 +1,6 @@
+rule: R03
+claim_span: "甲县处理率为 82%"
+verdict: hit
+severity: P0
+reconcile_expect:
+  conflicts: 1

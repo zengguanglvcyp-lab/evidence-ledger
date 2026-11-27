@@ -1,0 +1,7 @@
+prereg_version: 1
+frozen_at: "2025-01-15T00:00:00+08:00"
+thresholds:
+  - id: T1
+    metric: "主要比较显著性水平"
+    comparison: "<"
+    value: 0.05

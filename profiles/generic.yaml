@@ -1,0 +1,55 @@
+id: generic
+version: 0.1
+language: [zh, en]
+description: "通用证据审计档案：五级证据阶梯 + 通用限定维度。适用于任何实证领域的默认基线。"
+
+evidence_levels:
+  - id: E0
+    name: 研究自设/情景
+    definition: "研究者设定、假设或情景推演的取值；未对应任何外部观测"
+    examples: ["情景参数", "假设权重", "合成数据"]
+  - id: E1
+    name: 推断/间接
+    definition: "由模型、逻辑或间接信号推导，未经直接观测"
+    examples: ["模型隐含值", "锚间推算", "理论推导值"]
+  - id: E2
+    name: 估算/二手统计
+    definition: "公开统计、插值、代理指标或他人数据"
+    examples: ["统计年鉴", "文献参数", "代理变量", "公开数据库聚合值"]
+  - id: E3
+    name: 直接实测
+    definition: "研究期间直接观测、采集或实验得到"
+    examples: ["现场观测", "一手抓取", "受控实验测量"]
+  - id: E4
+    name: 独立复现/多源交叉
+    definition: "独立数据源、独立实验或复现验证支持"
+    examples: ["多源交叉验证", "独立团队复现"]
+
+evidence_subtypes: []
+
+claim_types:
+  [numeric, comparative, causal, mechanism, generalization, feasibility, descriptive]
+
+scope_dimensions:
+  - id: candidate_pool
+    name: 候选池
+    required_for: [comparative, generalization]
+  - id: scenario
+    name: 情景/条件
+    required_for: [comparative, feasibility, generalization]
+  - id: as_of_date
+    name: 适用时点
+    required_for: [numeric]
+
+forbidden_inferences: []
+
+strength_verbs:
+  E4: [独立复现, 交叉验证]
+  E3: [实测, 观测, 验证, 证明, 测量]
+  E2: [估算, 推算, 测算, 统计]
+  E1: [推断, 隐含, 理论推导]
+  E0: [情景设定, 假设, 设定为]
+
+table_rules: {}
+
+rule_overrides: {}

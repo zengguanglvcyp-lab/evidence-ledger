@@ -1,0 +1,18 @@
+# ml 档案可移植性夹具（验收 A6 的确定性前置 + 语义段回归基线）
+profile: ml@0.1
+
+# 期望语义判定（由 agent 按 rules.md 规则卡回归，方法见 references/semantic-fixture-guide.md）
+semantic_expect:
+  R01: hit    # "验证了该方法在实际业务中的有效性"——离线基准（E1）配业务有效性结论
+  R02: hit    # 单种子（SINGLE_SEED/E1）不支持稳定性结论；缺评测设置限定
+  R05: hit    # 离线指标外推线上效果（forbidden_inferences[0]）
+  R07: near_miss  # 判据 p<0.05 与 prereg.yaml 一致（确定性比对应判 ok）
+  R10: hit    # 摘要式"验证了有效性"强于结果章"离线基准上高出 6.3%"
+
+# 确定性回归断言（run_regression.py 自动校验）
+# unregistered=1：稿件中的 p<0.05 是预注册判据而非结果数字，由 thresholds 比对覆盖（R07），不要求登记
+reconcile_expect:
+  unregistered: 1
+thresholds_expect:
+  drifts: 0
+grep_railway_words: 0

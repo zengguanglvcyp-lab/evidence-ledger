@@ -1,0 +1,4 @@
+rule: R10
+claim_span: "模型隐含覆盖率高于基准方案"
+verdict: near_miss
+exemption: "摘要概括未升格动词、未删限定，与结果章强度一致"

@@ -1,0 +1,4 @@
+rule: R05
+claim_span: "据此可推知全体用户的满意度水平约为 91%"
+verdict: hit
+severity: P0

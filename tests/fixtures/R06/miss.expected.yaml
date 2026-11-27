@@ -1,0 +1,4 @@
+rule: R06
+claim_span: "不构成因果结论"
+verdict: near_miss
+exemption: "表述为相关关系并显式声明不构成因果，未将系数当因果证据"

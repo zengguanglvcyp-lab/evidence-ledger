@@ -1,0 +1,4 @@
+rule: R09
+claim_span: "有效回收率为 87.5%"
+verdict: pass
+exemption: "该数字已在登记表登记且数值一致，对账通过"

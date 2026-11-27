@@ -1,0 +1,4 @@
+rule: R01
+claim_span: "实测人均年收入为 2.84 万元"
+verdict: hit
+severity: P0

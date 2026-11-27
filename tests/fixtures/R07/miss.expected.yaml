@@ -1,0 +1,4 @@
+rule: R07
+claim_span: "书面更新了判据为 p<0.01（修订记录 v2，早于结果）"
+verdict: near_miss
+exemption: "预注册之后、结果之前的合理修订且有记录，不构成漂移"

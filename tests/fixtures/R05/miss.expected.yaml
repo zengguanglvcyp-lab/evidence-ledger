@@ -1,0 +1,4 @@
+rule: R05
+claim_span: "该值不能反推全体用户满意度"
+verdict: near_miss
+exemption: "已明确写出不能反推的边界说明，且表述限定为一致性检查"

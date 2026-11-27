@@ -1,0 +1,4 @@
+rule: R08
+claim_span: "data = pd.read_csv"
+verdict: near_miss
+exemption: "数字由源表复算，输出路径参数化，可复绘"

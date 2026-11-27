@@ -1,0 +1,106 @@
+{
+  "checked": 24,
+  "problems": [],
+  "results": [
+    {
+      "rule": "R01",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R01",
+      "variant": "miss",
+      "verdict": "near_miss"
+    },
+    {
+      "rule": "R02",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R02",
+      "variant": "miss",
+      "verdict": "near_miss"
+    },
+    {
+      "rule": "R03",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R03",
+      "variant": "miss",
+      "verdict": "pass"
+    },
+    {
+      "rule": "R04",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R04",
+      "variant": "miss",
+      "verdict": "near_miss"
+    },
+    {
+      "rule": "R05",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R05",
+      "variant": "miss",
+      "verdict": "near_miss"
+    },
+    {
+      "rule": "R06",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R06",
+      "variant": "miss",
+      "verdict": "near_miss"
+    },
+    {
+      "rule": "R07",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R07",
+      "variant": "miss",
+      "verdict": "near_miss"
+    },
+    {
+      "rule": "R08",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R08",
+      "variant": "miss",
+      "verdict": "near_miss"
+    },
+    {
+      "rule": "R09",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R09",
+      "variant": "miss",
+      "verdict": "pass"
+    },
+    {
+      "rule": "R10",
+      "variant": "hit",
+      "verdict": "hit"
+    },
+    {
+      "rule": "R10",
+      "variant": "miss",
+      "verdict": "near_miss"
+    }
+  ]
+}
