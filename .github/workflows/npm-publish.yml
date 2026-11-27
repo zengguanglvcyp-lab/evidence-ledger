@@ -1,8 +1,9 @@
 name: Publish npm package (GitHub Packages)
 
 on:
-  release:
-    types: [published]
+  push:
+    tags:
+      - "v*"
   workflow_dispatch:
 
 permissions:
@@ -22,7 +23,7 @@ jobs:
           scope: "@zengguanglvcyp-lab"
 
       - name: Sync package version with release tag
-        if: github.event_name == 'release'
+        if: startsWith(github.ref, 'refs/tags/v')
         run: |
           TAG="${GITHUB_REF_NAME#v}"
           npm version "$TAG" --no-git-tag-version --allow-same-version
