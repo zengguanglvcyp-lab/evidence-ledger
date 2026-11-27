@@ -1,0 +1,41 @@
+{
+  "name": "@zengguanglvcyp-lab/evidence-ledger",
+  "version": "1.0.0",
+  "description": "Claim–evidence ledger and audit for empirical research writing: map every number and claim to exactly resolvable anchors, audit 10 cross-disciplinary rules (R01-R10), output P0/P1/P2 reports and a diff-able ledger.",
+  "keywords": [
+    "evidence-audit",
+    "research-writing",
+    "reproducibility",
+    "skill",
+    "claim-audit"
+  ],
+  "license": "MIT",
+  "author": "zengguanglvcyp-lab",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zengguanglvcyp-lab/evidence-ledger.git"
+  },
+  "homepage": "https://github.com/zengguanglvcyp-lab/evidence-ledger",
+  "bugs": {
+    "url": "https://github.com/zengguanglvcyp-lab/evidence-ledger/issues"
+  },
+  "bin": {
+    "evidence-ledger": "bin/el.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "references/",
+    "profiles/",
+    "SKILL.md",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
