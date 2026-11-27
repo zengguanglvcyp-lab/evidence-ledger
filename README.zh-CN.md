@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # evidence-ledger
 
@@ -6,7 +6,7 @@
 
 *把"每条论断凭什么成立"变成可持久化、可 diff、可机器复核的台账，在投稿、返修、答辩前做证据门禁。*
 
-[![CI](https://github.com/YOUR_USERNAME/evidence-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/evidence-ledger/actions/workflows/ci.yml)
+[![CI](https://github.com/zengguanglvcyp-lab/evidence-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/zengguanglvcyp-lab/evidence-ledger/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)

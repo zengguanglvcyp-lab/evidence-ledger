@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # evidence-ledger
 
@@ -7,7 +7,7 @@
 
 *Make every claim in your manuscript defensible — before a reviewer makes you wish it were.*
 
-[![CI](https://github.com/YOUR_USERNAME/evidence-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/evidence-ledger/actions/workflows/ci.yml)
+[![CI](https://github.com/zengguanglvcyp-lab/evidence-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/zengguanglvcyp-lab/evidence-ledger/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)
